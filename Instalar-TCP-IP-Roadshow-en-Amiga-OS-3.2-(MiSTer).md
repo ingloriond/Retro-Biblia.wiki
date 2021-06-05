@@ -40,6 +40,7 @@ Añadir al final las siguientes lineas:
     AddNetInterface PPP
     run <NIL: >NIL: ppp_dialer S:PPP-Configurations/PPP
 
+Los archivos de configuración de Internet se encuentran en DEVS: Internet. El único que cambié fue name_resolution para agregar 8.8.8.8 como servidor de nombres. Roadshow viene con algunas utilidades básicas de Internet, como ftp y ping. Tan pronto como ejecute ppp_dialer, debería poder abrir un cli y hacer ping a la dirección IP de su MiSTer para asegurarse de que esté viendo la red local, y luego hacer ping a google.com para asegurarse de que la resolución de nombres esté funcionando.
 
 Reiniciar
 
