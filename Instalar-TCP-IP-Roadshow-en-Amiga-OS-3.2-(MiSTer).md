@@ -1,5 +1,6 @@
 ## Instalar TCP/IP Roadshow en Amiga OS 3.2 (MiSTer)
 --------------------------------------------------------
+![Template](https://user-images.githubusercontent.com/31018768/121953254-9deade80-cd5d-11eb-8389-5f01099e3be5.png)
 [Fuente/Source](https://misterfpga.org/viewtopic.php?t=2063)
 
 1.- Lo primero es instalar RoadShow para amiga. [RoadShow](http://roadshow.apc-tcp.de/index-en.php)
