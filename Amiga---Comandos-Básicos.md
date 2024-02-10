@@ -61,6 +61,9 @@ Dir sys:devs — Muestra el contenido de la carpeta sys:devs/
 
 Borra uno o más archivos.
 
+*- Borrar todos los archivos de un directorio
+   delete #?  all force
+
 8. HELP
 
 Permite obtener ayuda sobre el comando que se indique como parámetro.
@@ -78,3 +81,14 @@ Si se ejecuta sin parámetros, indica todas las rutas que están en el “path�
 11. SAY
 
 El comando say Hola ingloriond — reproduce por el altavoz “Hola ingloriond”
+
+12. Lha
+      *- Descomprimir un fichero:
+         lha e -x prueba.lha
+      *- Comprimir todo un directorio con lha
+         lha -r a prueba.lha sys/
+
+13. Recuperar chip ram con Blizard
+
+c:Blizkick Speedrom localfirst estressbuf=131072
+
